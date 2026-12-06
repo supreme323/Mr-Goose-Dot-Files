@@ -5,6 +5,7 @@ Before using my dot files the following feel free to change the keybinds
 <br>
 here is the required application/packages
 <br>
+-sddm (use SilentSDDM by @uiriansan as the sddm lockscreen and edit to your liking : https://github.com/uiriansan/SilentSDDM )
 -Cava <br>
 -Helium browser (installation is on yay -s helium-browser-bin)<br>
 -Fastfetch <br>
