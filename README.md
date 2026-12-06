@@ -18,6 +18,7 @@ here is the required application/packages
 -fuzzle<br>
 -flameshot<br>
 -fuzzle<br>
+-fish<br><br>
 <br><br>
 copy it directly to the ~/.config , make sure to back up your previous config <br>
 
