@@ -23,7 +23,7 @@ copy it directly to the ~/.config , make sure to back up your previous config <b
 
 <br><br>
 Basic keybindings
-kitty- <b>SUPER + Return <b>
+kitty- <b>SUPER + Return <b> <br>
 fuzzle - <b> SUPER + SPACE <b>
 
 
