@@ -22,7 +22,7 @@ here is the required application/packages
 copy it directly to the ~/.config , make sure to back up your previous config <br>
 
 <br><br>
-Basic keybindings
+Basic keybindings <br><br> 
 kitty- <b>SUPER + Return <b> <br>
 fuzzle - <b> SUPER + SPACE <b>
 
