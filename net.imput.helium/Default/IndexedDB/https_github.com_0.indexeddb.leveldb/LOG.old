@@ -1,0 +1,7 @@
+2026/11/05-19:34:54.945 5b8 Reusing MANIFEST /home/MrGoose/.config/net.imput.helium/Default/IndexedDB/https_github.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/05-19:34:54.945 5b8 Recovering log #3
+2026/11/05-19:34:54.949 5b8 Reusing old log /home/MrGoose/.config/net.imput.helium/Default/IndexedDB/https_github.com_0.indexeddb.leveldb/000003.log 
+2026/12/06-18:55:23.633 5b9 Level-0 table #5: started
+2026/12/06-18:55:23.642 5b9 Level-0 table #5: 113334 bytes OK
+2026/12/06-18:55:23.645 5b9 Delete type=0 #3
+2026/12/06-18:55:23.647 5b9 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

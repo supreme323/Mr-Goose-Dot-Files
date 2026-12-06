@@ -1,0 +1,9 @@
+2026/12/06-18:53:40.674 5b8 Reusing MANIFEST /home/MrGoose/.config/net.imput.helium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/06-18:53:40.674 5b8 Recovering log #24
+2026/12/06-18:53:40.674 5b8 Reusing old log /home/MrGoose/.config/net.imput.helium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000024.log 
+2026/12/06-18:53:41.183 5b8 Compacting 1@1 + 1@2 files
+2026/12/06-18:53:41.195 5b8 Generated table #27@1: 338 keys, 70187 bytes
+2026/12/06-18:53:41.195 5b8 Compacted 1@1 + 1@2 files => 70187 bytes
+2026/12/06-18:53:41.197 5b8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/06-18:53:41.198 5b8 Delete type=2 #23
+2026/12/06-18:53:41.198 5b8 Delete type=2 #25

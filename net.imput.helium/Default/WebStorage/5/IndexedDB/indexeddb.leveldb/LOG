@@ -1,0 +1,6 @@
+2026/12/05-22:10:36.982 363 Creating DB /home/MrGoose/.config/net.imput.helium/Default/WebStorage/5/IndexedDB/indexeddb.leveldb since it was missing.
+2026/12/05-22:10:36.987 363 Reusing MANIFEST /home/MrGoose/.config/net.imput.helium/Default/WebStorage/5/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/12/05-22:16:42.191 351 Level-0 table #5: started
+2026/12/05-22:16:42.194 351 Level-0 table #5: 10829 bytes OK
+2026/12/05-22:16:42.198 351 Delete type=0 #3
+2026/12/05-22:16:42.198 351 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
