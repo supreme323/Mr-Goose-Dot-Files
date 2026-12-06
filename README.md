@@ -1,11 +1,12 @@
 # Mr-Goose-Dot-Files
-My personal dot files (credits to @Zeibytes )
+My personal dot files on arch (credits to @Zeibytes )
 <br>
 Before using my dot files the following feel free to change the keybinds
 <br>
 here is the required application/packages
 <br>
 -Cava <br>
+-Helium browser (installation is on yay -s helium-browser-bin)<br>
 -Fastfetch <br>
 -Mangowm  <br>
 -Nautilus<br>
