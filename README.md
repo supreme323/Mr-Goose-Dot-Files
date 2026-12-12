@@ -25,7 +25,12 @@ here is the required application/packages
 -btop<br>
 <br><br>
 copy it directly to the ~/.config , make sure to back up your previous config <br>
+<br><br><br><br>
 
+Pacman command to install every packages<br>
+```
+sudo pacman -S sddm
+```
 <br><br>
 Basic keybindings <br><br> 
 kitty- <b>SUPER + Return </b> <br>
