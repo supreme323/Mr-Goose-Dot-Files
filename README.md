@@ -1,4 +1,10 @@
 # Mr-Goose-Dot-Files
+
+<br><br><br><br>
+<b><h1>SCREENSHOT PREVIEW</h1></b>
+<img width="1820" height="1023" alt="Preview" src="https://github.com/user-attachments/assets/26ffe7b4-7f02-4799-b8c7-f4819aba5f11" />
+
+<h1>From Mr Goose</h1>
 My personal dot files on arch (credits to @Zeibytes )
 <br>
 Before using my dot files feel free to change the keybinds
@@ -48,9 +54,7 @@ sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/ya
 <b><h1>KEYBINDINGS</h1></b>
 kitty- <b>SUPER + Return </b> <br>
 fuzzle - <b> SUPER + SPACE </b>
-<br><br><br><br>
-<b><h1>SCREENSHOT PREVIEW</h1></b>
-<img width="1820" height="1023" alt="Preview" src="https://github.com/user-attachments/assets/26ffe7b4-7f02-4799-b8c7-f4819aba5f11" />
+
 
 
 
