@@ -21,7 +21,6 @@ here is the required application/packages
 -fuzzle<br>
 -flameshot<br>
 -fuzzle<br>
--fish<br>
 -btop<br>
 <br><br>
 copy it directly to the ~/.config , make sure to back up your previous config <br>
@@ -29,7 +28,13 @@ copy it directly to the ~/.config , make sure to back up your previous config <b
 
 Pacman command to install every packages<br>
 ```
-sudo pacman -S sddm
+sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim pluse rofi rofi-bluetooth swaybg fuzzle flameshot fish btop
+```
+
+<br>
+also use yay if you must for this pakages
+```
+yay -S helium-browser-bin
 ```
 <br><br>
 Basic keybindings <br><br> 
