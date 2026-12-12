@@ -22,15 +22,16 @@ here is the required application/packages
 -flameshot<br>
 -fuzzle<br>
 -fish<br><br>
+-btop<br><br>
 <br><br>
 copy it directly to the ~/.config , make sure to back up your previous config <br>
 
 <br><br>
 Basic keybindings <br><br> 
-kitty- <b>SUPER + Return <b> <br>
-fuzzle - <b> SUPER + SPACE <b>
+kitty- <b>SUPER + Return </b> <br>
+fuzzle - <b> SUPER + SPACE </b>
 <br><br><br><br>
-<h1>SCREENSHOT PREVIEW</h1>
+<b><h1>SCREENSHOT PREVIEW</h1></b>
 <img width="1819" height="1023" alt="yep" src="https://github.com/user-attachments/assets/5f39f985-e206-4b8f-9c7b-6c9c9905af40" />
 
 
