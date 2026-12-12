@@ -3,10 +3,10 @@ My personal dot files on arch (credits to @Zeibytes )
 <br>
 Before using my dot files feel free to change the keybinds
 <br>
-here is the required application/packages
-<br><br>
+here is the required application/packages:
+<br>
 
--sddm (use SilentSDDM by @uiriansan as the sddm lockscreen and edit to your liking : https://github.com/uiriansan/SilentSDDM ) <br>
+-sddm (use SilentSDDM by @uiriansan as the sddm lockscreen and edit to your liking )<br>
 -Cava <br>
 -Helium browser (installation is on yay -s helium-browser-bin)<br>
 -Fastfetch <br>
@@ -21,9 +21,9 @@ here is the required application/packages
 -flameshot<br>
 -fuzzle<br>
 -btop<br>
-<br><br>
+<br>
 copy it directly to the ~/.config , make sure to back up your previous config <br>
-<br><br><br><br>
+<br>
 
 Pacman command to install every packages<br>
 ```
@@ -35,17 +35,17 @@ also use yay if you must for this pakages<br>
 ```
 yay -S helium-browser-bin rofi-bluetooth-git
 ```
-<br><h1>NOTE</h1><br>
-before installatioin make sure you have installed the yay package manager
+<br>
+<h1>SDDM</h1>
+<p>use this sddm https://github.com/uiriansan/SilentSDDM </p><br>
+<b><h1>NOTE</h1></b>
+before installatioin make sure you have installed the yay package manager:<br>
+
 ```
 sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
 ```
 
-
-
-
-<br><br>
-Basic keybindings <br><br> 
+<b><h1>KEYBINDINGS</h1></b>
 kitty- <b>SUPER + Return </b> <br>
 fuzzle - <b> SUPER + SPACE </b>
 <br><br><br><br>
