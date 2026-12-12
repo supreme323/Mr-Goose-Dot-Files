@@ -1,7 +1,7 @@
 # Mr-Goose-Dot-Files
 My personal dot files on arch (credits to @Zeibytes )
 <br>
-Before using my dot files the following feel free to change the keybinds
+Before using my dot files feel free to change the keybinds
 <br>
 here is the required application/packages
 <br><br>
@@ -27,16 +27,19 @@ copy it directly to the ~/.config , make sure to back up your previous config <b
 
 Pacman command to install every packages<br>
 ```
-sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim rofi rofi-bluetooth swaybg fuzzel flameshot fish btop
+sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim rofi swaybg fuzzel flameshot fish btop
 ```
-<
-  br>
+<br>
 also use yay if you must for this pakages<br>
 
 ```
-yay -S helium-broswer-bin
+yay -S helium-browser-bin rofi-bluetooth-git
 ```
-
+<br><h1>NOTE</h1><br>
+before installatioin make sure you have installed the yay package manager
+```
+sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
+```
 
 
 
