@@ -1,6 +1,6 @@
-# Mr-Goose-Dot-Files
 
-<br><br><br><br>
+
+
 <b><h1>SCREENSHOT PREVIEW</h1></b>
 <img width="1820" height="1023" alt="Preview" src="https://github.com/user-attachments/assets/26ffe7b4-7f02-4799-b8c7-f4819aba5f11" />
 
