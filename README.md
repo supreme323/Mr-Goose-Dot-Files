@@ -21,8 +21,8 @@ here is the required application/packages
 -fuzzle<br>
 -flameshot<br>
 -fuzzle<br>
--fish<br><br>
--btop<br><br>
+-fish<br>
+-btop<br>
 <br><br>
 copy it directly to the ~/.config , make sure to back up your previous config <br>
 
@@ -32,6 +32,7 @@ kitty- <b>SUPER + Return </b> <br>
 fuzzle - <b> SUPER + SPACE </b>
 <br><br><br><br>
 <b><h1>SCREENSHOT PREVIEW</h1></b>
-<img width="1819" height="1023" alt="yep" src="https://github.com/user-attachments/assets/5f39f985-e206-4b8f-9c7b-6c9c9905af40" />
+<img width="1820" height="1023" alt="Preview" src="https://github.com/user-attachments/assets/26ffe7b4-7f02-4799-b8c7-f4819aba5f11" />
+
 
 
