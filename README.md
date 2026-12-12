@@ -1,5 +1,35 @@
 # Mr-Goose-Dot-Files
-Dot files  of my personal dot files 
+My personal dot files on arch (credits to @Zeibytes )
+<br>
+Before using my dot files the following feel free to change the keybinds
+<br>
+here is the required application/packages
+<br>
+-sddm (use SilentSDDM by @uiriansan as the sddm lockscreen and edit to your liking : https://github.com/uiriansan/SilentSDDM ) <br>
+-Cava <br>
+-Helium browser (installation is on yay -s helium-browser-bin)<br>
+-Fastfetch <br>
+-Mangowm  <br>
+-Nautilus<br>
+-kitty<br>
+-nvim <br>
+-pulse<br>
+-rofi<br>
+-rofi-bluetooth<br>
+-swaybg<br>
+-fuzzle<br>
+-flameshot<br>
+-fuzzle<br>
+-fish<br><br>
+<br><br>
+copy it directly to the ~/.config , make sure to back up your previous config <br>
+
+<br><br>
+Basic keybindings <br><br> 
+kitty- <b>SUPER + Return <b> <br>
+fuzzle - <b> SUPER + SPACE <b>
+<br><br><br><br>
+<h1>SCREENSHOT PREVIEW</h1>
+<img width="1819" height="1023" alt="yep" src="https://github.com/user-attachments/assets/5f39f985-e206-4b8f-9c7b-6c9c9905af40" />
 
 
-used zei bytes rice for  the base
