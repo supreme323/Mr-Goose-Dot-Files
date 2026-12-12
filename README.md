@@ -14,7 +14,6 @@ here is the required application/packages
 -Nautilus<br>
 -kitty<br>
 -nvim <br>
--pulse<br>
 -rofi<br>
 -rofi-bluetooth<br>
 -swaybg<br>
@@ -28,14 +27,20 @@ copy it directly to the ~/.config , make sure to back up your previous config <b
 
 Pacman command to install every packages<br>
 ```
-sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim pluse rofi rofi-bluetooth swaybg fuzzle flameshot fish btop
+sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim rofi rofi-bluetooth swaybg fuzzel flameshot fish btop
+```
+<
+  br>
+also use yay if you must for this pakages<br>
+
+```
+yay -S helium-broswer-bin
 ```
 
-<br>
-also use yay if you must for this pakages
-```
-yay -S helium-browser-bin
-```
+
+
+
+
 <br><br>
 Basic keybindings <br><br> 
 kitty- <b>SUPER + Return </b> <br>
