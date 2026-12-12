@@ -4,7 +4,8 @@ My personal dot files on arch (credits to @Zeibytes )
 Before using my dot files the following feel free to change the keybinds
 <br>
 here is the required application/packages
-<br>
+<br><br>
+
 -sddm (use SilentSDDM by @uiriansan as the sddm lockscreen and edit to your liking : https://github.com/uiriansan/SilentSDDM ) <br>
 -Cava <br>
 -Helium browser (installation is on yay -s helium-browser-bin)<br>
