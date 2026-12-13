@@ -39,7 +39,7 @@ sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim rofi swaybg fuzze
 also use yay if you must for this pakages<br>
 
 ```
-yay -S helium-browser-bin rofi-bluetooth-git
+yay -S rofi-bluetooth-git
 ```
 <br>
 <h1>SDDM</h1>
