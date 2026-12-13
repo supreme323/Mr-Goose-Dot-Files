@@ -1,0 +1,45 @@
+[package]
+name = "alpm"
+version = "5.0.2"
+description = "Rust bindings for libalpm"
+documentation = "https://docs.rs/alpm"
+
+authors.workspace = true
+readme.workspace = true
+edition.workspace = true
+homepage.workspace = true
+repository.workspace = true
+license.workspace = true
+keywords.workspace = true
+
+exclude = ["tests"]
+
+[package.metadata.docs.rs]
+no-default-features = true
+features = [ "docs-rs" ]
+
+[features]
+default = ["checkver", "pkg-config"]
+mtree = ["libarchive", "libarchive3-sys"]
+git = ["alpm-sys/git"]
+pkg-config = ["alpm-sys/pkg-config"]
+static = ["alpm-sys/static"]
+generate = ["alpm-sys/generate"]
+checkver = []
+docs-rs = ["alpm-sys/docs-rs"]
+
+[dependencies]
+bitflags = "2.10.0"
+libarchive = { version = "0.1.1", optional = true }
+libarchive3-sys = { version = "0.1.2", optional = true }
+alpm-sys = { path = "../alpm-sys", version = "5.0.0", default-features = false }
+
+[build-dependencies]
+alpm-sys = { path = "../alpm-sys", version = "5.0.0", default-feature = false }
+
+[dev-dependencies]
+criterion = "0.8.0"
+
+[[bench]]
+name = "list"
+harness = false

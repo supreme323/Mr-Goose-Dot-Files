@@ -1,0 +1,72 @@
+{
+  "reflection" : [
+    {
+      "condition" : {
+        "typeReached" : "antlr.ASTFactory"
+      },
+      "type" : "antlr.CommonAST",
+      "methods" : [
+        {
+          "name" : "<init>",
+          "parameterTypes" : [ ]
+        }
+      ]
+    },
+    {
+      "condition" : {
+        "typeReached" : "antlr.ASTFactory"
+      },
+      "type" : "antlr.CommonASTWithHiddenTokens",
+      "methods" : [
+        {
+          "name" : "<init>",
+          "parameterTypes" : [
+            "antlr.Token"
+          ]
+        }
+      ]
+    },
+    {
+      "condition" : {
+        "typeReached" : "antlr.CharScanner"
+      },
+      "type" : "antlr.CommonToken",
+      "methods" : [
+        {
+          "name" : "<init>",
+          "parameterTypes" : [ ]
+        }
+      ]
+    },
+    {
+      "condition" : {
+        "typeReached" : "antlr.ASTFactory"
+      },
+      "type" : "antlr.Token"
+    },
+    {
+      "condition" : {
+        "typeReached" : "antlr.debug.LLkDebuggingParser"
+      },
+      "type" : "antlr.TokenBuffer"
+    },
+    {
+      "condition" : {
+        "typeReached" : "antlr.debug.LLkDebuggingParser"
+      },
+      "type" : "antlr.TokenStream"
+    },
+    {
+      "condition" : {
+        "typeReached" : "antlr.build.Tool"
+      },
+      "type" : "antlr.build.ANTLR"
+    },
+    {
+      "condition" : {
+        "typeReached" : "antlr.debug.LLkDebuggingParser"
+      },
+      "type" : "antlr.debug.LLkDebuggingParser"
+    }
+  ]
+}

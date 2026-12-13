@@ -1,0 +1,20 @@
+[package]
+name = "srcinfo"
+version = "2.1.0"
+authors = ["morganamilo <morganamilo@gmail.com>"]
+edition = "2024"
+description = "A libary for parsing .SRCINFO files"
+homepage = "https://github.com/Morganamilo/srcinfo.rs"
+repository = "https://github.com/Morganamilo/srcinfo.rs"
+documentation = "https://docs.rs/srcinfo"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+keywords = ["srcinfo", "pkgbuild", "arch", "makepkg", "aur"]
+categories = ["parser-implementations"]
+include = ["src/**/*", "LICENSE", "README.md", "CHANGELOG.md"]
+
+[dependencies]
+serde = { version = "1", optional = true, features = ["serde_derive"] }
+
+[features]
+serde = ["dep:serde"]
