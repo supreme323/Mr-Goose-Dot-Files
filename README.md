@@ -49,7 +49,7 @@ before installatioin make sure you have installed the yay package manager:<br>
 sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
 ```
 
-also make sure to read the iportant thingi on folder sddm_theme_thingi
+<i><b><h4>also make sure to read the iportant thingi on folder sddm_theme_thingi</h4></b></i>
 <b><h1>KEYBINDINGS</h1></b>
 kitty- <b>SUPER + Return </b> <br>
 fuzzle - <b> SUPER + SPACE </b>
