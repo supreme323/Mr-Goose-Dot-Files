@@ -27,23 +27,21 @@ here is the required application/packages:
 -flameshot<br>
 -fuzzle<br>
 -btop<br>
+-Networkmanager-dmenu<br>
 <br>
 copy it directly to the ~/.config , make sure to back up your previous config <br>
 <br>
 
-Pacman command to install every packages<br>
+Terminal command to install every packages<br>
 ```
 sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim rofi swaybg fuzzel flameshot fish btop
+yay -S rofi-bluetooth-git networkmanager-dmenu
 ```
-<br>
-also use yay if you must for this pakages<br>
 
-```
-yay -S rofi-bluetooth-git
-```
 <br>
-<h1>SDDM</h1>
+<h1>Additional Tinkering</h1>
 <p>use this sddm https://github.com/uiriansan/SilentSDDM </p><br>
+<p>use Networkmanager-dmenu to manage networks : https://github.com/firecat53/networkmanager-dmenu</p><br>
 <b><h1>NOTE</h1></b>
 before installatioin make sure you have installed the yay package manager:<br>
 
