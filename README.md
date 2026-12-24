@@ -51,16 +51,18 @@ sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim rofi swaybg fuzze
 yay -S rofi-bluetooth-git networkmanager-dmenu
 ```
 
+<i>before installatioin make sure you have installed the yay package manager:</i><br>
+
+```
+sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
+```
+
 <br>
 <h1>Additional Tinkering</h1>
 <p>use this sddm https://github.com/uiriansan/SilentSDDM </p><br>
 <p>use Networkmanager-dmenu to manage networks : https://github.com/firecat53/networkmanager-dmenu</p><br>
 <b><h1>NOTE</h1></b>
-before installatioin make sure you have installed the yay package manager:<br>
-
-```
-sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
-```
+<p>no notes lol</p>
 
 <i><b><h4>also make sure to read the iportant thingi on folder sddm_theme_thingi</h4></b></i>
 <b><h1>KEYBINDINGS</h1></b>
