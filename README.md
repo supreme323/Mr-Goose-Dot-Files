@@ -14,7 +14,6 @@ here is the required application/packages:
 
 -sddm (use SilentSDDM by @uiriansan as the sddm lockscreen and edit to your liking )<br>
 -Cava <br>
--Helium browser (installation is on yay -s helium-browser-bin)<br>
 -Fastfetch <br>
 -Mangowm  <br>
 -Nautilus<br>
@@ -30,8 +29,8 @@ here is the required application/packages:
 -Networkmanager-dmenu<br>
 <br>
 <p>Optional packages:
--Helium browser
--metrolist.
+-Helium browser<br>
+-metrolist.<br>
 </p>
 <br>
 copy it directly to the ~/.config , make sure to back up your previous config <br>
