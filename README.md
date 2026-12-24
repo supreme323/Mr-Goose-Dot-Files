@@ -67,8 +67,8 @@ sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/ya
 <i><b><h4>also make sure to read the iportant thingi on folder sddm_theme_thingi</h4></b></i>
 <b><h1>KEYBINDINGS</h1></b>
 kitty- <b>SUPER + Return </b> <br>
-fuzzle - <b> SUPER + SPACE </b>
-All the keybindings are editable on <b><i> {dotfiles}/mango/config.conf</i> </b>
+fuzzle - <b> SUPER + SPACE </b> <br>
+All the keybindings are editable on <b><i> <br> {dotfiles}/mango/config.conf</i> </b>
 
 
 
