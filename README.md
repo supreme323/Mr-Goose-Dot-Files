@@ -37,10 +37,18 @@
 copy it directly to the ~/.config , make sure to back up your previous config <br>
 <br>
 
-Terminal command to install every packages<br>
+<h1>Installation on arch:</h1>
+<b>for every packages</b>
+
 ```
 sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim rofi swaybg fuzzel flameshot fish btop
-yay -S rofi-bluetooth-git networkmanager-dmenu metrolist-desktop-bin
+yay -S rofi-bluetooth-git networkmanager-dmenu metrolist-desktop-bin helium-broswer-bin
+```
+
+<b>Required packages</b>
+```
+sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim rofi swaybg fuzzel flameshot fish btop
+yay -S rofi-bluetooth-git networkmanager-dmenu
 ```
 
 <br>
