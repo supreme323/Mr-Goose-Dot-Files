@@ -59,8 +59,8 @@ sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/ya
 
 <br>
 <h1>Additional Tinkering</h1>
-<p>use this sddm https://github.com/uiriansan/SilentSDDM </p><br>
-<p>use Networkmanager-dmenu to manage networks : https://github.com/firecat53/networkmanager-dmenu</p><br>
+<p>used this sddm https://github.com/uiriansan/SilentSDDM </p><br>
+<p>used Networkmanager-dmenu to manage networks : https://github.com/firecat53/networkmanager-dmenu</p><br>
 <b><h1>NOTE</h1></b>
 <p>no notes lol</p>
 
