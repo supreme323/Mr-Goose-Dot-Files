@@ -29,13 +29,18 @@ here is the required application/packages:
 -btop<br>
 -Networkmanager-dmenu<br>
 <br>
+<p>Optional packages:
+-Helium browser
+-metrolist.
+</p>
+<br>
 copy it directly to the ~/.config , make sure to back up your previous config <br>
 <br>
 
 Terminal command to install every packages<br>
 ```
 sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim rofi swaybg fuzzel flameshot fish btop
-yay -S rofi-bluetooth-git networkmanager-dmenu
+yay -S rofi-bluetooth-git networkmanager-dmenu metrolist-desktop-bin
 ```
 
 <br>
