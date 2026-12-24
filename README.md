@@ -5,8 +5,9 @@
 <img width="1820" height="1023" alt="Preview" src="https://github.com/user-attachments/assets/26ffe7b4-7f02-4799-b8c7-f4819aba5f11" />
 
 <h1>From Mr Goose</h1>
-<p>just some personal dot files to make my linux setup to be made from scratch easier , hope it doesnt become a os like that one DHH made.
-<b></b>DISCLAMER</b>:this was built for one purpose only , be my gui interface for my any linux setup</p>
+<p>just some personal dot files to make my linux setup to be made from scratch easier , hope it doesnt become a os like that one DHH made.<br>
+<BR>
+<h5><b>DISCLAMER</b>:this was built for one purpose only , be my gui interface for my any linux setup</p></h5>
 <br>
 
 <h1>Packages</h1>
