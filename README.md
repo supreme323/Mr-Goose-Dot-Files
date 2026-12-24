@@ -4,10 +4,9 @@
 <b><h3>SCREENSHOT PREVIEW</h3></b>
 <img width="1820" height="1023" alt="Preview" src="https://github.com/user-attachments/assets/26ffe7b4-7f02-4799-b8c7-f4819aba5f11" />
 
-<img width="1820" height="1023" alt="image" src="https://github.com/user-attachments/assets/041182ff-defb-488e-a51f-7b862e51a745" />
-
 <h1>From Mr Goose</h1>
-<p>just some personal dot files to make my linux setup easier from scrach , hope it doesnt become a os </p>
+<p>just some personal dot files to make my linux setup to be made from scratch easier , hope it doesnt become a os 
+this was built for one purpose only , be my gui interface for my any linux setup</p>
 <br>
 
 <h1>Packages</h1>
