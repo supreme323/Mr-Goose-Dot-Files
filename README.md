@@ -29,7 +29,7 @@
 -Networkmanager-dmenu<br>
 <br>
 
-<p><b>Optional packages:<b></b>
+<p><b>Optional packages:<b></b><br>
 -Helium browser<br>
 -metrolist.<br>
 </p>
