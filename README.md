@@ -29,10 +29,7 @@
 -Networkmanager-dmenu<br>
 <br>
 
-<p><b>Optional packages:</b><br>
--Helium browser<br>
--metrolist.<br>
-</p>
+
 <br>
 copy it directly to the ~/.config , make sure to back up your previous config <br>
 <br>
@@ -42,7 +39,7 @@ copy it directly to the ~/.config , make sure to back up your previous config <b
 
 ```
 sudo pacman -S sddm cava fastfetch mangowm nautilus kitty nvim rofi swaybg fuzzel flameshot fish btop
-yay -S rofi-bluetooth-git networkmanager-dmenu metrolist-desktop-bin helium-broswer-bin
+yay -S rofi-bluetooth-git networkmanager-dmenu 
 ```
 
 <b>Required packages</b>
