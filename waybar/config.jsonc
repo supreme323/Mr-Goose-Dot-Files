@@ -3,12 +3,15 @@
         "custom/arch",
         "ext/workspaces",
         "custom/sep",
-        "mpris"
+        "mpris",
+        
     ],
-    "modules-center": [],
+    "modules-center": [
+  ],
 
     "modules-right": [
-        "custom/cpucat",
+        "custom/sep",  
+        "network",
         "custom/sep",
         "wireplumber",
         "custom/sep",
@@ -20,7 +23,7 @@
         "custom/sep",
         "clock",
         "custom/sep",
-        "tray"
+        "tray",
     ],
 
     "ext/workspaces": {
@@ -52,7 +55,7 @@
         "format-paused": "󰐊 {artist} - {title}",
         "max-length": 45,
         "tooltip": true,
-        "player": "drift"
+        "player": "metrolist"
     },
 
     "wireplumber": {

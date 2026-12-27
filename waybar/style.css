@@ -1,4 +1,4 @@
-@define-color bg    #101119; 
+@define-color bg    #101119;
 @define-color fg    #a9b1d6; 
 @define-color blk   #32344a; 
 @define-color red   #f7768e; 
@@ -9,6 +9,7 @@
 @define-color cyn   #0db9d7; 
 @define-color brblk #444b6a; 
 @define-color white #ffffff; 
+@define-color golarc #f9af4e;
 
 * {
     font-family: "Iosevka Nerd Font", monospace;
