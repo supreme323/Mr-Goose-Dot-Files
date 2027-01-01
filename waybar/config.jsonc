@@ -51,8 +51,8 @@
     },
 
     "mpris": {
-        "format": " {artist} - {title}",
-        "format-paused": "󰐊 {artist} - {title}",
+        "format": "{artist}",
+        "format-paused": "{artist}=Paused btw",
         "max-length": 45,
         "tooltip": true,
         "player": "metrolist"
